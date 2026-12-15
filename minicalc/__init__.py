@@ -21,3 +21,13 @@ def div(a, b):
     if b == 0:
         raise ValueError("el divisor no puede ser 0")
     return a / b
+
+
+def factorial(n):
+    """Devuelve el factorial de `n`."""
+    if n < 0:
+        raise ValueError("`n` no puede ser negativo")
+    resultado = 1
+    for factor in range(2, n + 1):
+        resultado *= factor
+    return resultado
