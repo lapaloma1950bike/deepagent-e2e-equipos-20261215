@@ -1,6 +1,6 @@
 import pytest
 
-from minicalc import add, div, mul, sub
+from minicalc import add, div, media, mul, sub
 
 
 def test_add():
@@ -22,3 +22,17 @@ def test_div():
     assert div(9, 3) == 3
     with pytest.raises(ValueError):
         div(1, 0)
+
+
+def test_media():
+    assert media([1, 2, 3, 4]) == 2.5
+    assert media([-1, 1]) == 0
+
+
+def test_media_un_elemento():
+    assert media([7]) == 7
+
+
+def test_media_vacia():
+    with pytest.raises(ValueError):
+        media([])

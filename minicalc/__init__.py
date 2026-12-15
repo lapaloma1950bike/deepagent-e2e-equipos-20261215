@@ -21,3 +21,19 @@ def div(a, b):
     if b == 0:
         raise ValueError("el divisor no puede ser 0")
     return a / b
+
+
+def media(valores):
+    """Devuelve la media aritmética de `valores`.
+
+    `valores` puede ser cualquier iterable de números.
+    Lanza `ValueError` si `valores` está vacío.
+    """
+    total = 0
+    cuenta = 0
+    for valor in valores:
+        total += valor
+        cuenta += 1
+    if cuenta == 0:
+        raise ValueError("la lista de valores no puede estar vacía")
+    return total / cuenta
