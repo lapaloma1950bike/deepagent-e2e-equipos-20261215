@@ -21,3 +21,15 @@ def div(a, b):
     if b == 0:
         raise ValueError("el divisor no puede ser 0")
     return a / b
+
+
+def pow(a, b):
+    """Devuelve `a` elevado a `b`."""
+    return a**b
+
+
+def mod(a, b):
+    """Devuelve el resto de `a` entre `b`."""
+    if b == 0:
+        raise ValueError("el divisor no puede ser 0")
+    return a % b
