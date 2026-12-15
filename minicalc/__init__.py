@@ -21,3 +21,8 @@ def div(a, b):
     if b == 0:
         raise ValueError("el divisor no puede ser 0")
     return a / b
+
+
+def neg(a):
+    """Devuelve la negación de `a`."""
+    return -a
