@@ -1,6 +1,6 @@
 import pytest
 
-from minicalc import add, div, mul, sub
+from minicalc import add, div, factorial, mul, sub
 
 
 def test_add():
@@ -22,3 +22,17 @@ def test_div():
     assert div(9, 3) == 3
     with pytest.raises(ValueError):
         div(1, 0)
+
+
+def test_factorial():
+    assert factorial(0) == 1
+    assert factorial(1) == 1
+    assert factorial(5) == 120
+    assert factorial(10) == 3628800
+
+
+def test_factorial_negativo():
+    with pytest.raises(ValueError):
+        factorial(-1)
+    with pytest.raises(ValueError):
+        factorial(-10)
